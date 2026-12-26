@@ -4,7 +4,7 @@
 
 Prepare the documentation for the recognition of Hatice's Turkish specialist qualification in emergency medicine (Acil Tıp Uzmanlığı) in Germany.
 
-The initial objective is to translate approximately 100 pages of Turkish medical training documents (PDF scans, approximately 20 MB) into German.
+The initial objective is to translate approximately 100 pages of Turkish medical training documents (PDF scans, in folder original certificates) into German.
 
 Later, the project will also serve to analyse the Turkish specialist training and compare it with German medical training requirements.
 
@@ -12,7 +12,7 @@ Later, the project will also serve to analyse the Turkish specialist training an
 
 - Private GitHub repository for storage and version control.
 - VS Code with Codex as the primary working environment.
-- LuaLaTeX for translations (to be verified and confirmed)
+- LuaLaTeX (TeX Live 2026) with Arial and babel for Turkish and German. From the document directory run `latexmk -lualatex -synctex=1 main_de.tex main_tr.tex`. LaTeX Workshop builds the corresponding main file on save.
 - LaTeX Workshop for automatic compilation and PDF previews within VS Code.
 - Markdown for documentation and analysis.
 - Python for document processing and automation where useful (if necessary)

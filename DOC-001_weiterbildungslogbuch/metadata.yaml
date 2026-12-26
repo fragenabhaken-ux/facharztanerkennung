@@ -1,0 +1,1291 @@
+id: DOC-001
+title_tr: Acil Tıp Uzmanlık Eğitimi Karnesi
+title_de: Logbuch der Facharztweiterbildung – Notfallmedizin
+source: original_certificates/00004614.pdf
+scan_count: 52
+working_copy: working/DOC-001_rotated.pdf
+rotation_ccw_degrees:
+  page_1: 0
+  pages_2_to_52: 90
+status: working_translation
+visual_check: completed
+human_verification: pending
+output_page_count: 103
+compiler: LuaLaTeX (LuaHBTeX 1.24.0, TeX Live 2026)
+pages:
+- scan: 1
+  side: full
+  printed_page: null
+  original_page: sections/00_apostille/p001_full_original.pdf
+  transcription_pdf: sections/00_apostille/p001_full_tr.pdf
+  translation_pdf: sections/00_apostille/p001_full_de.pdf
+  review_items:
+  - id: 001-P001-01
+    location: Fields 7, 9 and 10
+    task: Verify the official title and partially legible seals.
+    machine_confidence: low
+    human_verification: pending
+- scan: 2
+  side: left
+  printed_page: null
+  original_page: sections/01_cover/p002_left_original.pdf
+  transcription_pdf: sections/01_cover/p002_left_tr.pdf
+  translation_pdf: sections/01_cover/p002_left_de.pdf
+  review_items:
+  - id: 001-P002-01
+    location: Margin
+    task: Check the covered stamps.
+    machine_confidence: low
+    human_verification: pending
+- scan: 2
+  side: right
+  printed_page: null
+  original_page: sections/01_cover/p002_right_original.pdf
+  transcription_pdf: sections/01_cover/p002_right_tr.pdf
+  translation_pdf: sections/01_cover/p002_right_de.pdf
+  review_items: []
+- scan: 3
+  side: left
+  printed_page: null
+  original_page: sections/02_personal_data/p003_left_original.pdf
+  transcription_pdf: sections/02_personal_data/p003_left_tr.pdf
+  translation_pdf: sections/02_personal_data/p003_left_de.pdf
+  review_items: []
+- scan: 3
+  side: right
+  printed_page: null
+  original_page: sections/02_personal_data/p003_right_original.pdf
+  transcription_pdf: sections/02_personal_data/p003_right_tr.pdf
+  translation_pdf: sections/02_personal_data/p003_right_de.pdf
+  review_items:
+  - id: 001-P005-01
+    location: Row 1, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P005-02
+    location: Row 2, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P005-03
+    location: Row 3, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P005-04
+    location: Row 4, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P005-05
+    location: Row 5, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+- scan: 4
+  side: left
+  printed_page: null
+  original_page: sections/02_personal_data/p004_left_original.pdf
+  transcription_pdf: sections/02_personal_data/p004_left_tr.pdf
+  translation_pdf: sections/02_personal_data/p004_left_de.pdf
+  review_items:
+  - id: 001-01
+    location: Row 1
+    task: Check email spelling, especially before @.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-02
+    location: Row 2
+    task: Confirm Acil Tıp → Notfallmedizin for the glossary.
+    machine_confidence: high
+    human_verification: pending
+  - id: 001-03
+    location: Row 3
+    task: Check T.C. SBÜ İstanbul Bağcılar SUAM, especially the final acronym.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-04
+    location: Rows 4 and 6
+    task: Check Eylül 2017 and 17.04.2017. The TUS session appears later than the training start. Preserve both if confirmed.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-05
+    location: Row 5
+    task: Confirm score 46,340 including decimal comma.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-06
+    location: Row 7
+    task: Confirm end date 12.01.2022.
+    machine_confidence: high
+    human_verification: pending
+  - id: 001-07
+    location: Row 8
+    task: Check whether 05.11.2020 means topic assignment as on printed page 92. German draft now uses assignment.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-08
+    location: Rows 9–10
+    task: Check both supervisor names, titles and German role descriptions.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-09
+    location: Left margin
+    task: Check stamp wording and registration number against paper if available. Confirm illegibility if unresolved.
+    machine_confidence: low
+    human_verification: pending
+- scan: 4
+  side: right
+  printed_page: null
+  original_page: sections/03_contents/p004_right_original.pdf
+  transcription_pdf: sections/03_contents/p004_right_tr.pdf
+  translation_pdf: sections/03_contents/p004_right_de.pdf
+  review_items: []
+- scan: 5
+  side: left
+  printed_page: null
+  original_page: sections/04_basic_competencies/p005_left_original.pdf
+  transcription_pdf: sections/04_basic_competencies/p005_left_tr.pdf
+  translation_pdf: sections/04_basic_competencies/p005_left_de.pdf
+  review_items: []
+- scan: 5
+  side: right
+  printed_page: null
+  original_page: sections/04_basic_competencies/p005_right_original.pdf
+  transcription_pdf: sections/04_basic_competencies/p005_right_tr.pdf
+  translation_pdf: sections/04_basic_competencies/p005_right_de.pdf
+  review_items: []
+- scan: 6
+  side: left
+  printed_page: null
+  original_page: sections/04_basic_competencies/p006_left_original.pdf
+  transcription_pdf: sections/04_basic_competencies/p006_left_tr.pdf
+  translation_pdf: sections/04_basic_competencies/p006_left_de.pdf
+  review_items: []
+- scan: 6
+  side: right
+  printed_page: 9
+  original_page: sections/04_basic_competencies/p006_right_original.pdf
+  transcription_pdf: sections/04_basic_competencies/p006_right_tr.pdf
+  translation_pdf: sections/04_basic_competencies/p006_right_de.pdf
+  review_items: []
+- scan: 7
+  side: left
+  printed_page: 10
+  original_page: sections/04_basic_competencies/p007_left_original.pdf
+  transcription_pdf: sections/04_basic_competencies/p007_left_tr.pdf
+  translation_pdf: sections/04_basic_competencies/p007_left_de.pdf
+  review_items: []
+- scan: 7
+  side: right
+  printed_page: 11
+  original_page: sections/04_basic_competencies/p007_right_original.pdf
+  transcription_pdf: sections/04_basic_competencies/p007_right_tr.pdf
+  translation_pdf: sections/04_basic_competencies/p007_right_de.pdf
+  review_items: []
+- scan: 8
+  side: left
+  printed_page: 12
+  original_page: sections/04_basic_competencies/p008_left_original.pdf
+  transcription_pdf: sections/04_basic_competencies/p008_left_tr.pdf
+  translation_pdf: sections/04_basic_competencies/p008_left_de.pdf
+  review_items: []
+- scan: 8
+  side: right
+  printed_page: 13
+  original_page: sections/04_basic_competencies/p008_right_original.pdf
+  transcription_pdf: sections/04_basic_competencies/p008_right_tr.pdf
+  translation_pdf: sections/04_basic_competencies/p008_right_de.pdf
+  review_items: []
+- scan: 9
+  side: left
+  printed_page: 14
+  original_page: sections/04_basic_competencies/p009_left_original.pdf
+  transcription_pdf: sections/04_basic_competencies/p009_left_tr.pdf
+  translation_pdf: sections/04_basic_competencies/p009_left_de.pdf
+  review_items: []
+- scan: 9
+  side: right
+  printed_page: null
+  original_page: sections/05_symptoms/p009_right_original.pdf
+  transcription_pdf: sections/05_symptoms/p009_right_tr.pdf
+  translation_pdf: sections/05_symptoms/p009_right_de.pdf
+  review_items: []
+- scan: 10
+  side: left
+  printed_page: null
+  original_page: sections/05_symptoms/p010_left_original.pdf
+  transcription_pdf: sections/05_symptoms/p010_left_tr.pdf
+  translation_pdf: sections/05_symptoms/p010_left_de.pdf
+  review_items: []
+- scan: 10
+  side: right
+  printed_page: 17
+  original_page: sections/05_symptoms/p010_right_original.pdf
+  transcription_pdf: sections/05_symptoms/p010_right_tr.pdf
+  translation_pdf: sections/05_symptoms/p010_right_de.pdf
+  review_items: []
+- scan: 11
+  side: left
+  printed_page: 18
+  original_page: sections/05_symptoms/p011_left_original.pdf
+  transcription_pdf: sections/05_symptoms/p011_left_tr.pdf
+  translation_pdf: sections/05_symptoms/p011_left_de.pdf
+  review_items: []
+- scan: 11
+  side: right
+  printed_page: 19
+  original_page: sections/05_symptoms/p011_right_original.pdf
+  transcription_pdf: sections/05_symptoms/p011_right_tr.pdf
+  translation_pdf: sections/05_symptoms/p011_right_de.pdf
+  review_items: []
+- scan: 12
+  side: left
+  printed_page: 20
+  original_page: sections/06_clinical/p012_left_original.pdf
+  transcription_pdf: sections/06_clinical/p012_left_tr.pdf
+  translation_pdf: sections/06_clinical/p012_left_de.pdf
+  review_items:
+  - id: 001-P022-01
+    location: Row 5
+    task: Check the level under the stamp.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P022-02
+    location: Row 7
+    task: Check the level under the stamp.
+    machine_confidence: low
+    human_verification: pending
+- scan: 12
+  side: right
+  printed_page: 21
+  original_page: sections/06_clinical/p012_right_original.pdf
+  transcription_pdf: sections/06_clinical/p012_right_tr.pdf
+  translation_pdf: sections/06_clinical/p012_right_de.pdf
+  review_items: []
+- scan: 13
+  side: left
+  printed_page: 22
+  original_page: sections/06_clinical/p013_left_original.pdf
+  transcription_pdf: sections/06_clinical/p013_left_tr.pdf
+  translation_pdf: sections/06_clinical/p013_left_de.pdf
+  review_items: []
+- scan: 13
+  side: right
+  printed_page: 23
+  original_page: sections/06_clinical/p013_right_original.pdf
+  transcription_pdf: sections/06_clinical/p013_right_tr.pdf
+  translation_pdf: sections/06_clinical/p013_right_de.pdf
+  review_items: []
+- scan: 14
+  side: left
+  printed_page: 24
+  original_page: sections/06_clinical/p014_left_original.pdf
+  transcription_pdf: sections/06_clinical/p014_left_tr.pdf
+  translation_pdf: sections/06_clinical/p014_left_de.pdf
+  review_items: []
+- scan: 14
+  side: right
+  printed_page: 25
+  original_page: sections/06_clinical/p014_right_original.pdf
+  transcription_pdf: sections/06_clinical/p014_right_tr.pdf
+  translation_pdf: sections/06_clinical/p014_right_de.pdf
+  review_items: []
+- scan: 15
+  side: left
+  printed_page: 26
+  original_page: sections/06_clinical/p015_left_original.pdf
+  transcription_pdf: sections/06_clinical/p015_left_tr.pdf
+  translation_pdf: sections/06_clinical/p015_left_de.pdf
+  review_items:
+  - id: 001-P028-01
+    location: Row 3
+    task: Check the level under the stamp.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P028-02
+    location: Row 4
+    task: Check the level under the stamp.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P028-03
+    location: Row 6
+    task: Check the level under the stamp.
+    machine_confidence: low
+    human_verification: pending
+- scan: 15
+  side: right
+  printed_page: 27
+  original_page: sections/06_clinical/p015_right_original.pdf
+  transcription_pdf: sections/06_clinical/p015_right_tr.pdf
+  translation_pdf: sections/06_clinical/p015_right_de.pdf
+  review_items:
+  - id: 001-P029-01
+    location: Row 4
+    task: Check the level under the stamp.
+    machine_confidence: low
+    human_verification: pending
+- scan: 16
+  side: left
+  printed_page: 28
+  original_page: sections/06_clinical/p016_left_original.pdf
+  transcription_pdf: sections/06_clinical/p016_left_tr.pdf
+  translation_pdf: sections/06_clinical/p016_left_de.pdf
+  review_items: []
+- scan: 16
+  side: right
+  printed_page: 29
+  original_page: sections/06_clinical/p016_right_original.pdf
+  transcription_pdf: sections/06_clinical/p016_right_tr.pdf
+  translation_pdf: sections/06_clinical/p016_right_de.pdf
+  review_items:
+  - id: 001-P031-01
+    location: Row 1
+    task: Check the level under the stamp.
+    machine_confidence: low
+    human_verification: pending
+- scan: 17
+  side: left
+  printed_page: 30
+  original_page: sections/06_clinical/p017_left_original.pdf
+  transcription_pdf: sections/06_clinical/p017_left_tr.pdf
+  translation_pdf: sections/06_clinical/p017_left_de.pdf
+  review_items:
+  - id: 001-P032-01
+    location: Row 6
+    task: Check the level under the stamp.
+    machine_confidence: low
+    human_verification: pending
+- scan: 17
+  side: right
+  printed_page: 31
+  original_page: sections/06_clinical/p017_right_original.pdf
+  transcription_pdf: sections/06_clinical/p017_right_tr.pdf
+  translation_pdf: sections/06_clinical/p017_right_de.pdf
+  review_items: []
+- scan: 18
+  side: left
+  printed_page: 32
+  original_page: sections/06_clinical/p018_left_original.pdf
+  transcription_pdf: sections/06_clinical/p018_left_tr.pdf
+  translation_pdf: sections/06_clinical/p018_left_de.pdf
+  review_items: []
+- scan: 18
+  side: right
+  printed_page: 33
+  original_page: sections/06_clinical/p018_right_original.pdf
+  transcription_pdf: sections/06_clinical/p018_right_tr.pdf
+  translation_pdf: sections/06_clinical/p018_right_de.pdf
+  review_items: []
+- scan: 19
+  side: left
+  printed_page: 34
+  original_page: sections/06_clinical/p019_left_original.pdf
+  transcription_pdf: sections/06_clinical/p019_left_tr.pdf
+  translation_pdf: sections/06_clinical/p019_left_de.pdf
+  review_items: []
+- scan: 19
+  side: right
+  printed_page: 35
+  original_page: sections/07_procedures/p019_right_original.pdf
+  transcription_pdf: sections/07_procedures/p019_right_tr.pdf
+  translation_pdf: sections/07_procedures/p019_right_de.pdf
+  review_items: []
+- scan: 20
+  side: left
+  printed_page: 36
+  original_page: sections/07_procedures/p020_left_original.pdf
+  transcription_pdf: sections/07_procedures/p020_left_tr.pdf
+  translation_pdf: sections/07_procedures/p020_left_de.pdf
+  review_items: []
+- scan: 20
+  side: right
+  printed_page: 37
+  original_page: sections/07_procedures/p020_right_original.pdf
+  transcription_pdf: sections/07_procedures/p020_right_tr.pdf
+  translation_pdf: sections/07_procedures/p020_right_de.pdf
+  review_items:
+  - id: 001-P039-01
+    location: Regional anaesthesia
+    task: Confirm that approval 2 is printed twice.
+    machine_confidence: medium
+    human_verification: pending
+- scan: 21
+  side: left
+  printed_page: 38
+  original_page: sections/07_procedures/p021_left_original.pdf
+  transcription_pdf: sections/07_procedures/p021_left_tr.pdf
+  translation_pdf: sections/07_procedures/p021_left_de.pdf
+  review_items: []
+- scan: 21
+  side: right
+  printed_page: 39
+  original_page: sections/07_procedures/p021_right_original.pdf
+  transcription_pdf: sections/07_procedures/p021_right_tr.pdf
+  translation_pdf: sections/07_procedures/p021_right_de.pdf
+  review_items: []
+- scan: 22
+  side: left
+  printed_page: 40
+  original_page: sections/07_procedures/p022_left_original.pdf
+  transcription_pdf: sections/07_procedures/p022_left_tr.pdf
+  translation_pdf: sections/07_procedures/p022_left_de.pdf
+  review_items: []
+- scan: 22
+  side: right
+  printed_page: 41
+  original_page: sections/07_procedures/p022_right_original.pdf
+  transcription_pdf: sections/07_procedures/p022_right_tr.pdf
+  translation_pdf: sections/07_procedures/p022_right_de.pdf
+  review_items: []
+- scan: 23
+  side: left
+  printed_page: 42
+  original_page: sections/07_procedures/p023_left_original.pdf
+  transcription_pdf: sections/07_procedures/p023_left_tr.pdf
+  translation_pdf: sections/07_procedures/p023_left_de.pdf
+  review_items: []
+- scan: 23
+  side: right
+  printed_page: 43
+  original_page: sections/07_procedures/p023_right_original.pdf
+  transcription_pdf: sections/07_procedures/p023_right_tr.pdf
+  translation_pdf: sections/07_procedures/p023_right_de.pdf
+  review_items: []
+- scan: 24
+  side: left
+  printed_page: 44
+  original_page: sections/07_procedures/p024_left_original.pdf
+  transcription_pdf: sections/07_procedures/p024_left_tr.pdf
+  translation_pdf: sections/07_procedures/p024_left_de.pdf
+  review_items: []
+- scan: 24
+  side: right
+  printed_page: 45
+  original_page: sections/07_procedures/p024_right_original.pdf
+  transcription_pdf: sections/07_procedures/p024_right_tr.pdf
+  translation_pdf: sections/07_procedures/p024_right_de.pdf
+  review_items: []
+- scan: 25
+  side: left
+  printed_page: 46
+  original_page: sections/07_procedures/p025_left_original.pdf
+  transcription_pdf: sections/07_procedures/p025_left_tr.pdf
+  translation_pdf: sections/07_procedures/p025_left_de.pdf
+  review_items: []
+- scan: 25
+  side: right
+  printed_page: 47
+  original_page: sections/07_procedures/p025_right_original.pdf
+  transcription_pdf: sections/07_procedures/p025_right_tr.pdf
+  translation_pdf: sections/07_procedures/p025_right_de.pdf
+  review_items: []
+- scan: 26
+  side: left
+  printed_page: 48
+  original_page: sections/07_procedures/p026_left_original.pdf
+  transcription_pdf: sections/07_procedures/p026_left_tr.pdf
+  translation_pdf: sections/07_procedures/p026_left_de.pdf
+  review_items: []
+- scan: 26
+  side: right
+  printed_page: 49
+  original_page: sections/07_procedures/p026_right_original.pdf
+  transcription_pdf: sections/07_procedures/p026_right_tr.pdf
+  translation_pdf: sections/07_procedures/p026_right_de.pdf
+  review_items: []
+- scan: 27
+  side: left
+  printed_page: 50
+  original_page: sections/07_procedures/p027_left_original.pdf
+  transcription_pdf: sections/07_procedures/p027_left_tr.pdf
+  translation_pdf: sections/07_procedures/p027_left_de.pdf
+  review_items: []
+- scan: 27
+  side: right
+  printed_page: 51
+  original_page: sections/07_procedures/p027_right_original.pdf
+  transcription_pdf: sections/07_procedures/p027_right_tr.pdf
+  translation_pdf: sections/07_procedures/p027_right_de.pdf
+  review_items: []
+- scan: 28
+  side: left
+  printed_page: 52
+  original_page: sections/07_procedures/p028_left_original.pdf
+  transcription_pdf: sections/07_procedures/p028_left_tr.pdf
+  translation_pdf: sections/07_procedures/p028_left_de.pdf
+  review_items: []
+- scan: 28
+  side: right
+  printed_page: 53
+  original_page: sections/07_procedures/p028_right_original.pdf
+  transcription_pdf: sections/07_procedures/p028_right_tr.pdf
+  translation_pdf: sections/07_procedures/p028_right_de.pdf
+  review_items:
+  - id: 001-P055-01
+    location: Row 6
+    task: Is there a separate third signature for eye pressure?
+    machine_confidence: low
+    human_verification: pending
+- scan: 29
+  side: left
+  printed_page: 54
+  original_page: sections/07_procedures/p029_left_original.pdf
+  transcription_pdf: sections/07_procedures/p029_left_tr.pdf
+  translation_pdf: sections/07_procedures/p029_left_de.pdf
+  review_items: []
+- scan: 29
+  side: right
+  printed_page: 55
+  original_page: sections/07_procedures/p029_right_original.pdf
+  transcription_pdf: sections/07_procedures/p029_right_tr.pdf
+  translation_pdf: sections/07_procedures/p029_right_de.pdf
+  review_items: []
+- scan: 30
+  side: left
+  printed_page: 56
+  original_page: sections/07_procedures/p030_left_original.pdf
+  transcription_pdf: sections/07_procedures/p030_left_tr.pdf
+  translation_pdf: sections/07_procedures/p030_left_de.pdf
+  review_items: []
+- scan: 30
+  side: right
+  printed_page: 57
+  original_page: sections/07_procedures/p030_right_original.pdf
+  transcription_pdf: sections/07_procedures/p030_right_tr.pdf
+  translation_pdf: sections/07_procedures/p030_right_de.pdf
+  review_items: []
+- scan: 31
+  side: left
+  printed_page: 58
+  original_page: sections/07_procedures/p031_left_original.pdf
+  transcription_pdf: sections/07_procedures/p031_left_tr.pdf
+  translation_pdf: sections/07_procedures/p031_left_de.pdf
+  review_items: []
+- scan: 31
+  side: right
+  printed_page: 59
+  original_page: sections/07_procedures/p031_right_original.pdf
+  transcription_pdf: sections/07_procedures/p031_right_tr.pdf
+  translation_pdf: sections/07_procedures/p031_right_de.pdf
+  review_items: []
+- scan: 32
+  side: left
+  printed_page: 60
+  original_page: sections/07_procedures/p032_left_original.pdf
+  transcription_pdf: sections/07_procedures/p032_left_tr.pdf
+  translation_pdf: sections/07_procedures/p032_left_de.pdf
+  review_items: []
+- scan: 32
+  side: right
+  printed_page: 61
+  original_page: sections/07_procedures/p032_right_original.pdf
+  transcription_pdf: sections/07_procedures/p032_right_tr.pdf
+  translation_pdf: sections/07_procedures/p032_right_de.pdf
+  review_items: []
+- scan: 33
+  side: left
+  printed_page: 62
+  original_page: sections/07_procedures/p033_left_original.pdf
+  transcription_pdf: sections/07_procedures/p033_left_tr.pdf
+  translation_pdf: sections/07_procedures/p033_left_de.pdf
+  review_items: []
+- scan: 33
+  side: right
+  printed_page: 63
+  original_page: sections/07_procedures/p033_right_original.pdf
+  transcription_pdf: sections/07_procedures/p033_right_tr.pdf
+  translation_pdf: sections/07_procedures/p033_right_de.pdf
+  review_items: []
+- scan: 34
+  side: left
+  printed_page: null
+  original_page: sections/08_rotations/p034_left_original.pdf
+  transcription_pdf: sections/08_rotations/p034_left_tr.pdf
+  translation_pdf: sections/08_rotations/p034_left_de.pdf
+  review_items: []
+- scan: 34
+  side: right
+  printed_page: null
+  original_page: sections/08_rotations/p034_right_original.pdf
+  transcription_pdf: sections/08_rotations/p034_right_tr.pdf
+  translation_pdf: sections/08_rotations/p034_right_de.pdf
+  review_items: []
+- scan: 35
+  side: left
+  printed_page: null
+  original_page: sections/08_rotations/p035_left_original.pdf
+  transcription_pdf: sections/08_rotations/p035_left_tr.pdf
+  translation_pdf: sections/08_rotations/p035_left_de.pdf
+  review_items: []
+- scan: 35
+  side: right
+  printed_page: 67
+  original_page: sections/08_rotations/p035_right_original.pdf
+  transcription_pdf: sections/08_rotations/p035_right_tr.pdf
+  translation_pdf: sections/08_rotations/p035_right_de.pdf
+  review_items:
+  - id: 001-P069-01
+    location: Stamp
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+- scan: 36
+  side: left
+  printed_page: 68
+  original_page: sections/08_rotations/p036_left_original.pdf
+  transcription_pdf: sections/08_rotations/p036_left_tr.pdf
+  translation_pdf: sections/08_rotations/p036_left_de.pdf
+  review_items:
+  - id: 001-P070-01
+    location: Stamp
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+- scan: 36
+  side: right
+  printed_page: 69
+  original_page: sections/08_rotations/p036_right_original.pdf
+  transcription_pdf: sections/08_rotations/p036_right_tr.pdf
+  translation_pdf: sections/08_rotations/p036_right_de.pdf
+  review_items:
+  - id: 001-P071-01
+    location: Stamp
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+- scan: 37
+  side: left
+  printed_page: 70
+  original_page: sections/08_rotations/p037_left_original.pdf
+  transcription_pdf: sections/08_rotations/p037_left_tr.pdf
+  translation_pdf: sections/08_rotations/p037_left_de.pdf
+  review_items:
+  - id: 001-P072-01
+    location: Stamp
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+- scan: 37
+  side: right
+  printed_page: 71
+  original_page: sections/08_rotations/p037_right_original.pdf
+  transcription_pdf: sections/08_rotations/p037_right_tr.pdf
+  translation_pdf: sections/08_rotations/p037_right_de.pdf
+  review_items: []
+- scan: 38
+  side: left
+  printed_page: 72
+  original_page: sections/08_rotations/p038_left_original.pdf
+  transcription_pdf: sections/08_rotations/p038_left_tr.pdf
+  translation_pdf: sections/08_rotations/p038_left_de.pdf
+  review_items:
+  - id: 001-P074-01
+    location: Stamp
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+- scan: 38
+  side: right
+  printed_page: 73
+  original_page: sections/08_rotations/p038_right_original.pdf
+  transcription_pdf: sections/08_rotations/p038_right_tr.pdf
+  translation_pdf: sections/08_rotations/p038_right_de.pdf
+  review_items: []
+- scan: 39
+  side: left
+  printed_page: 74
+  original_page: sections/08_rotations/p039_left_original.pdf
+  transcription_pdf: sections/08_rotations/p039_left_tr.pdf
+  translation_pdf: sections/08_rotations/p039_left_de.pdf
+  review_items:
+  - id: 001-P076-01
+    location: Stamp
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+- scan: 39
+  side: right
+  printed_page: 75
+  original_page: sections/08_rotations/p039_right_original.pdf
+  transcription_pdf: sections/08_rotations/p039_right_tr.pdf
+  translation_pdf: sections/08_rotations/p039_right_de.pdf
+  review_items:
+  - id: 001-P077-01
+    location: Signature 1
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P077-02
+    location: Signature 2
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P077-03
+    location: Signature 3
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P077-04
+    location: Signature 4
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P077-05
+    location: Signature 5
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+- scan: 40
+  side: left
+  printed_page: 76
+  original_page: sections/08_rotations/p040_left_original.pdf
+  transcription_pdf: sections/08_rotations/p040_left_tr.pdf
+  translation_pdf: sections/08_rotations/p040_left_de.pdf
+  review_items:
+  - id: 001-P078-01
+    location: Stamp
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P078-02
+    location: Row 3
+    task: Check the level under the stamp.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P078-03
+    location: Row 5
+    task: Check the level under the stamp.
+    machine_confidence: low
+    human_verification: pending
+- scan: 40
+  side: right
+  printed_page: 77
+  original_page: sections/08_rotations/p040_right_original.pdf
+  transcription_pdf: sections/08_rotations/p040_right_tr.pdf
+  translation_pdf: sections/08_rotations/p040_right_de.pdf
+  review_items:
+  - id: 001-P079-01
+    location: Stamp
+    task: Confirm the name and visible stamp or handwritten details.
+    machine_confidence: low
+    human_verification: pending
+- scan: 41
+  side: left
+  printed_page: null
+  original_page: sections/09_exams/p041_left_original.pdf
+  transcription_pdf: sections/09_exams/p041_left_tr.pdf
+  translation_pdf: sections/09_exams/p041_left_de.pdf
+  review_items: []
+- scan: 41
+  side: right
+  printed_page: null
+  original_page: sections/09_exams/p041_right_original.pdf
+  transcription_pdf: sections/09_exams/p041_right_tr.pdf
+  translation_pdf: sections/09_exams/p041_right_de.pdf
+  review_items: []
+- scan: 42
+  side: left
+  printed_page: 80
+  original_page: sections/09_exams/p042_left_original.pdf
+  transcription_pdf: sections/09_exams/p042_left_tr.pdf
+  translation_pdf: sections/09_exams/p042_left_de.pdf
+  review_items:
+  - id: 001-P082-01
+    location: Formative Prüfung im 1. Jahr
+    task: Check the handwritten date.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P082-02
+    location: Formative Prüfung im 1. Jahr
+    task: Check the handwritten score.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P082-03
+    location: Formative Prüfung im 1. Jahr
+    task: Check the handwritten score in words.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P082-04
+    location: Formative Prüfung im 2. Jahr
+    task: Check the handwritten date.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P082-05
+    location: Formative Prüfung im 2. Jahr
+    task: Check the handwritten score.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P082-06
+    location: Formative Prüfung im 2. Jahr
+    task: Check the handwritten score in words.
+    machine_confidence: medium
+    human_verification: pending
+- scan: 42
+  side: right
+  printed_page: 81
+  original_page: sections/09_exams/p042_right_original.pdf
+  transcription_pdf: sections/09_exams/p042_right_tr.pdf
+  translation_pdf: sections/09_exams/p042_right_de.pdf
+  review_items:
+  - id: 001-P083-01
+    location: Formative Prüfung im 3. Jahr
+    task: Check the handwritten date.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P083-02
+    location: Formative Prüfung im 3. Jahr
+    task: Check the handwritten score.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P083-03
+    location: Formative Prüfung im 3. Jahr
+    task: Check the handwritten score in words.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P083-04
+    location: Formative Prüfung im 4. Jahr
+    task: Check the handwritten date.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P083-05
+    location: Formative Prüfung im 4. Jahr
+    task: Check the handwritten score.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P083-06
+    location: Formative Prüfung im 4. Jahr
+    task: Check the handwritten score in words.
+    machine_confidence: medium
+    human_verification: pending
+- scan: 43
+  side: left
+  printed_page: 82
+  original_page: sections/09_exams/p043_left_original.pdf
+  transcription_pdf: sections/09_exams/p043_left_tr.pdf
+  translation_pdf: sections/09_exams/p043_left_de.pdf
+  review_items:
+  - id: 001-P084-01
+    location: Summative Prüfung
+    task: Check the handwritten date.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P084-02
+    location: Summative Prüfung
+    task: Check the handwritten score.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P084-03
+    location: Summative Prüfung
+    task: Check the handwritten score in words.
+    machine_confidence: medium
+    human_verification: pending
+- scan: 43
+  side: right
+  printed_page: 83
+  original_page: sections/09_exams/p043_right_original.pdf
+  transcription_pdf: sections/09_exams/p043_right_tr.pdf
+  translation_pdf: sections/09_exams/p043_right_de.pdf
+  review_items:
+  - id: 001-P085-01
+    location: Summary
+    task: Review the reversed order of the first two scores against printed page 80.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P085-02
+    location: Row 1, column 2
+    task: Verify the handwritten entry against the scan. Compare with printed page 80.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P085-03
+    location: Row 2, column 2
+    task: Verify the handwritten entry against the scan. Compare with printed page 80.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P085-04
+    location: Row 3, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P085-05
+    location: Row 3, column 3
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P085-06
+    location: Row 4, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P085-07
+    location: Row 5, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P085-08
+    location: Row 6, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+- scan: 44
+  side: left
+  printed_page: null
+  original_page: sections/10_science/p044_left_original.pdf
+  transcription_pdf: sections/10_science/p044_left_tr.pdf
+  translation_pdf: sections/10_science/p044_left_de.pdf
+  review_items: []
+- scan: 44
+  side: right
+  printed_page: null
+  original_page: sections/10_science/p044_right_original.pdf
+  transcription_pdf: sections/10_science/p044_right_tr.pdf
+  translation_pdf: sections/10_science/p044_right_de.pdf
+  review_items: []
+- scan: 45
+  side: left
+  printed_page: 86
+  original_page: sections/10_science/p045_left_original.pdf
+  transcription_pdf: sections/10_science/p045_left_tr.pdf
+  translation_pdf: sections/10_science/p045_left_de.pdf
+  review_items:
+  - id: 001-P088-01
+    location: Row 1, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P088-02
+    location: Row 1, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P088-03
+    location: Row 2, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P088-04
+    location: Row 2, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P088-05
+    location: Row 3, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P088-06
+    location: Row 3, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P088-07
+    location: Row 4, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P088-08
+    location: Row 4, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+- scan: 45
+  side: right
+  printed_page: 87
+  original_page: sections/10_science/p045_right_original.pdf
+  transcription_pdf: sections/10_science/p045_right_tr.pdf
+  translation_pdf: sections/10_science/p045_right_de.pdf
+  review_items:
+  - id: 001-P089-01
+    location: Row 1, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P089-02
+    location: Row 1, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P089-03
+    location: Row 2, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P089-04
+    location: Row 2, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P089-05
+    location: Row 3, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P089-06
+    location: Row 3, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P089-07
+    location: Row 4, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P089-08
+    location: Row 4, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+- scan: 46
+  side: left
+  printed_page: 88
+  original_page: sections/10_science/p046_left_original.pdf
+  transcription_pdf: sections/10_science/p046_left_tr.pdf
+  translation_pdf: sections/10_science/p046_left_de.pdf
+  review_items:
+  - id: 001-P090-01
+    location: Row 1, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P090-02
+    location: Row 1, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P090-03
+    location: Row 2, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P090-04
+    location: Row 2, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P090-05
+    location: Row 3, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P090-06
+    location: Row 3, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P090-07
+    location: Row 4, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P090-08
+    location: Row 4, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+- scan: 46
+  side: right
+  printed_page: 89
+  original_page: sections/10_science/p046_right_original.pdf
+  transcription_pdf: sections/10_science/p046_right_tr.pdf
+  translation_pdf: sections/10_science/p046_right_de.pdf
+  review_items:
+  - id: 001-P091-01
+    location: Row 1, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P091-02
+    location: Row 1, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P091-03
+    location: Row 2, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P091-04
+    location: Row 2, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P091-05
+    location: Row 3, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P091-06
+    location: Row 3, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+- scan: 47
+  side: left
+  printed_page: null
+  original_page: sections/11_thesis/p047_left_original.pdf
+  transcription_pdf: sections/11_thesis/p047_left_tr.pdf
+  translation_pdf: sections/11_thesis/p047_left_de.pdf
+  review_items: []
+- scan: 47
+  side: right
+  printed_page: null
+  original_page: sections/11_thesis/p047_right_original.pdf
+  transcription_pdf: sections/11_thesis/p047_right_tr.pdf
+  translation_pdf: sections/11_thesis/p047_right_de.pdf
+  review_items: []
+- scan: 48
+  side: left
+  printed_page: 92
+  original_page: sections/11_thesis/p048_left_original.pdf
+  transcription_pdf: sections/11_thesis/p048_left_tr.pdf
+  translation_pdf: sections/11_thesis/p048_left_de.pdf
+  review_items:
+  - id: 001-P094-01
+    location: Row 1, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P094-02
+    location: Row 2, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P094-03
+    location: Row 3, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P094-04
+    location: Row 4, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P094-05
+    location: Row 4, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P094-06
+    location: Row 5, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P094-07
+    location: Row 5, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P094-08
+    location: Row 6, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P094-09
+    location: Row 6, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P094-10
+    location: Row 7, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P094-11
+    location: Row 7, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P094-12
+    location: Row 8, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P094-13
+    location: Row 8, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: low
+    human_verification: pending
+  - id: 001-P094-14
+    location: Row 9, column 1
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+  - id: 001-P094-15
+    location: Row 9, column 2
+    task: Verify the handwritten entry against the scan.
+    machine_confidence: medium
+    human_verification: pending
+- scan: 48
+  side: right
+  printed_page: 93
+  original_page: sections/11_thesis/p048_right_original.pdf
+  transcription_pdf: sections/11_thesis/p048_right_tr.pdf
+  translation_pdf: sections/11_thesis/p048_right_de.pdf
+  review_items: []
+- scan: 49
+  side: left
+  printed_page: 94
+  original_page: sections/11_thesis/p049_left_original.pdf
+  transcription_pdf: sections/11_thesis/p049_left_tr.pdf
+  translation_pdf: sections/11_thesis/p049_left_de.pdf
+  review_items: []
+- scan: 49
+  side: right
+  printed_page: null
+  original_page: sections/12_explanations/p049_right_original.pdf
+  transcription_pdf: sections/12_explanations/p049_right_tr.pdf
+  translation_pdf: sections/12_explanations/p049_right_de.pdf
+  review_items: []
+- scan: 50
+  side: left
+  printed_page: 96
+  original_page: sections/12_explanations/p050_left_original.pdf
+  transcription_pdf: sections/12_explanations/p050_left_tr.pdf
+  translation_pdf: sections/12_explanations/p050_left_de.pdf
+  review_items: []
+- scan: 50
+  side: right
+  printed_page: 97
+  original_page: sections/12_explanations/p050_right_original.pdf
+  transcription_pdf: sections/12_explanations/p050_right_tr.pdf
+  translation_pdf: sections/12_explanations/p050_right_de.pdf
+  review_items:
+  - id: 001-P099-01
+    location: Last paragraph
+    task: Check the source switches from four to three main levels.
+    machine_confidence: medium
+    human_verification: pending
+- scan: 51
+  side: left
+  printed_page: 98
+  original_page: sections/12_explanations/p051_left_original.pdf
+  transcription_pdf: sections/12_explanations/p051_left_tr.pdf
+  translation_pdf: sections/12_explanations/p051_left_de.pdf
+  review_items:
+  - id: 001-P100-01
+    location: First paragraph
+    task: Confirm the stated restriction on B despite B, A entries in the tables.
+    machine_confidence: medium
+    human_verification: pending
+- scan: 51
+  side: right
+  printed_page: null
+  original_page: sections/13_back/p051_right_original.pdf
+  transcription_pdf: sections/13_back/p051_right_tr.pdf
+  translation_pdf: sections/13_back/p051_right_de.pdf
+  review_items: []
+- scan: 52
+  side: left
+  printed_page: null
+  original_page: sections/13_back/p052_left_original.pdf
+  transcription_pdf: sections/13_back/p052_left_tr.pdf
+  translation_pdf: sections/13_back/p052_left_de.pdf
+  review_items: []
+- scan: 52
+  side: right
+  printed_page: null
+  original_page: sections/13_back/p052_right_original.pdf
+  transcription_pdf: sections/13_back/p052_right_tr.pdf
+  translation_pdf: sections/13_back/p052_right_de.pdf
+  review_items: []

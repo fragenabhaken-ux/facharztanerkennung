@@ -1,0 +1,23 @@
+﻿\documentclass[11pt]{article}
+\usepackage[a5paper,margin=13mm]{geometry}
+\usepackage{fontspec,array}
+\setmainfont{Arial}[ItalicFont=ariali.ttf]
+\raggedright\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\entry}[2]{\parbox[c][13mm][c]{\linewidth}{\raggedright #1} & \textit{#2}\\\hline}
+\newenvironment{record}{\small\hyphenpenalty=10000\relax\begin{tabular}{|m{49mm}|m{60mm}|}\hline}{\end{tabular}}
+\usepackage{adjustbox}
+\newcommand{\sheet}[3]{\clearpage\begingroup
+\def\folio{#3}
+{\fontsize{8}{10}\selectfont #1\hfill DOC-001 · #2\par}
+\smallskip\hrule\medskip
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max totalsize={\linewidth}{163mm}}
+\begin{minipage}{\linewidth}\raggedright
+\hyphenpenalty=10000\relax
+\renewcommand{\arraystretch}{1.17}
+\setlength{\extrarowheight}{1pt}
+}
+\newcommand{\finishsheet}{\par\end{minipage}\end{adjustbox}\par
+\vfill\hrule\smallskip{\footnotesize [?] = \iflanguage{ngerman}{unsicher}{belirsiz}\hfill\folio\par}\endgroup\clearpage}
+
