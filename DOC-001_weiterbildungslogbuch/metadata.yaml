@@ -9,12 +9,17 @@ rotation_ccw_degrees:
   pages_2_to_52: 90
 status: working_translation
 visual_check: completed
+marker_review: Rechecked against scans. Only unresolved readings carry inline markers. Initial confidence and human verification remain separate.
+level_correction: PDF 28, allergic and anaphylactic reactions, TT rather than ETT after magnification. Human review pending.
 human_verification: pending
 output_page_count: 103
 compiler: LuaLaTeX (LuaHBTeX 1.24.0, TeX Live 2026)
+review_guidance: Use bound page 3 for specialty terminology and page 4 for matching stamp descriptions. Check each impression independently.
 pages:
 - scan: 1
   side: full
+  human_verification: verified
+  verified_scope: Both transcription and translation accepted as presented on bound PDF page 1.
   printed_page: null
   original_page: sections/00_apostille/p001_full_original.pdf
   transcription_pdf: sections/00_apostille/p001_full_tr.pdf
@@ -24,9 +29,12 @@ pages:
     location: Fields 7, 9 and 10
     task: Verify the official title and partially legible seals.
     machine_confidence: low
-    human_verification: pending
+    human_verification: verified
+    decision: Accepted as presented, including the stated limits of legibility.
 - scan: 2
   side: left
+  human_verification: verified
+  verified_scope: Both transcription and translation accepted as presented on bound PDF page 2.
   printed_page: null
   original_page: sections/01_cover/p002_left_original.pdf
   transcription_pdf: sections/01_cover/p002_left_tr.pdf
@@ -36,9 +44,12 @@ pages:
     location: Margin
     task: Check the covered stamps.
     machine_confidence: low
-    human_verification: pending
+    human_verification: verified
+    decision: Accepted as presented, including the stated limits of legibility.
 - scan: 2
   side: right
+  human_verification: verified
+  verified_scope: Both transcription and translation accepted as presented on bound PDF page 3.
   printed_page: null
   original_page: sections/01_cover/p002_right_original.pdf
   transcription_pdf: sections/01_cover/p002_right_tr.pdf
@@ -46,6 +57,8 @@ pages:
   review_items: []
 - scan: 3
   side: left
+  human_verification: verified
+  verified_scope: Both transcription and translation accepted as presented on bound PDF page 4.
   printed_page: null
   original_page: sections/02_personal_data/p003_left_original.pdf
   transcription_pdf: sections/02_personal_data/p003_left_tr.pdf
